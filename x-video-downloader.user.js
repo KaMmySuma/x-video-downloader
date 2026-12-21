@@ -1,14 +1,14 @@
 // ==UserScript==
 // @name         X / Twitter 视频下载器
 // @namespace    https://x.com/
-// @version      0.1.0
+// @version      0.1.1
 // @description  在 X (Twitter) 播放器控件栏内添加「下载」按钮，一键保存最高画质 MP4 到本地，支持选择清晰度与复制直链；GIF 动图支持右键保存
 // @author       KaMmy
 // @license      MIT
 // @homepageURL  https://github.com/KaMmySuma/x-video-downloader
 // @supportURL   https://github.com/KaMmySuma/x-video-downloader/issues
-// @updateURL    https://raw.githubusercontent.com/KaMmySuma/x-video-downloader/main/x-video-downloader.user.js
-// @downloadURL  https://raw.githubusercontent.com/KaMmySuma/x-video-downloader/main/x-video-downloader.user.js
+// @updateURL    https://update.greasyfork.org/scripts/612116/X%20%20Twitter%20%E8%A7%86%E9%A2%91%E4%B8%8B%E8%BD%BD%E5%99%A8.user.js
+// @downloadURL  https://update.greasyfork.org/scripts/612116/X%20%20Twitter%20%E8%A7%86%E9%A2%91%E4%B8%8B%E8%BD%BD%E5%99%A8.user.js
 // @match        https://x.com/*
 // @match        https://twitter.com/*
 // @run-at       document-start

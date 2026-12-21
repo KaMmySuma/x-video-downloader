@@ -10,7 +10,8 @@
 | --- | --- |
 | 项目 | X / Twitter 视频下载器（Tampermonkey 油猴脚本） |
 | 仓库 | https://github.com/KaMmySuma/x-video-downloader （Public，`main` 分支） |
-| 当前版本 | v0.1.0（初版） |
+| 发布页 | GreasyFork：https://greasyfork.org/zh-CN/scripts/612116 （脚本 ID `612116`，更新地址 `https://update.greasyfork.org/scripts/612116/<脚本名>.user.js`；脚本头 `@updateURL` / `@downloadURL` 已指向该地址，Tampermonkey 从 GreasyFork 自动更新） |
+| 当前版本 | v0.1.1 |
 | 形态 | 单文件油猴脚本，无构建、无依赖、无打包，`@grant none`，`@run-at document-start`，运行在页面主世界 |
 | 作者 / 许可 | KaMmy / MIT |
 | 适配环境 | 新版 X 前端（x.com / twitter.com），Chrome + Tampermonkey 5.x |
@@ -118,9 +119,10 @@ box  div.relative.isolate.z-0.flex.aspect-video...      ← video.parentElement
 1. 改代码 → `node --check x-video-downloader.user.js` → 改 `@version`、README 更新日志、本文件「项目速览」。
 2. `git add` + `git commit`（前缀规范见「开发规范」）。
 3. 推送到 `origin main`：使用有推送权限的 GitHub 凭据（凭据只在本机使用，不写入 remote URL、脚本或仓库文件）。
-4. 更新 Tampermonkey 中已安装的脚本：打开脚本 raw 地址 `https://raw.githubusercontent.com/KaMmySuma/x-video-downloader/main/x-video-downloader.user.js`，Tampermonkey 会弹出安装确认页；**先核对页面显示的版本号**，再点 `安装 / 重新安装 / 更新 / 降级`，随后关闭确认页与临时标签页。CDN 可能短时返回旧版本，可用固定提交的 jsDelivr 地址 `https://cdn.jsdelivr.net/gh/KaMmySuma/x-video-downloader@<commit-sha>/x-video-downloader.user.js` 绕过；不要在存在多个旧确认页时盲点按钮。
-5. 验证：刷新 X 页面，确认脚本注入与功能正常（见「六、验证清单」）。
-6. 清理临时文件，保持工作树干净；仓库内不保留调试脚本。
+4. 同步 GreasyFork（脚本 ID `612116`，由用户操作或授权后执行）：发版后把新版本同步到 GreasyFork。脚本头 `@updateURL` / `@downloadURL` 指向 GreasyFork 更新地址 `https://update.greasyfork.org/scripts/612116/X%20%20Twitter%20%E8%A7%86%E9%A2%91%E4%B8%8B%E8%BD%BD%E5%99%A8.user.js`，Tampermonkey 的自动更新以 GreasyFork 为准；GreasyFork 脚本页描述与 README 保持一致，README 顶部徽章通过 shields.io 实时读取 GreasyFork 数据（`greasyfork/v|dt|dd|rating-count|l/<id>`），无需手动更新。
+5. 更新 Tampermonkey 中已安装的脚本：打开上述 GreasyFork 更新地址（或 GitHub raw 地址 `https://raw.githubusercontent.com/KaMmySuma/x-video-downloader/main/x-video-downloader.user.js`），Tampermonkey 会弹出安装确认页；**先核对页面显示的版本号**，再点 `安装 / 重新安装 / 更新 / 降级`，随后关闭确认页与临时标签页。CDN 可能短时返回旧版本，可用固定提交的 jsDelivr 地址 `https://cdn.jsdelivr.net/gh/KaMmySuma/x-video-downloader@<commit-sha>/x-video-downloader.user.js` 绕过；不要在存在多个旧确认页时盲点按钮。
+6. 验证：刷新 X 页面，确认脚本注入与功能正常（见「六、验证清单」）。
+7. 清理临时文件，保持工作树干净；仓库内不保留调试脚本。
 
 ---
 

@@ -1,5 +1,11 @@
 # X / Twitter 视频下载器
 
+[![GreasyFork 版本](https://img.shields.io/greasyfork/v/612116?label=greasyfork)](https://greasyfork.org/zh-CN/scripts/612116)
+[![总安装量](https://img.shields.io/greasyfork/dt/612116)](https://greasyfork.org/zh-CN/scripts/612116)
+[![每日安装量](https://img.shields.io/greasyfork/dd/612116)](https://greasyfork.org/zh-CN/scripts/612116)
+[![评分](https://img.shields.io/greasyfork/rating-count/612116)](https://greasyfork.org/zh-CN/scripts/612116)
+[![License](https://img.shields.io/greasyfork/l/612116)](https://greasyfork.org/zh-CN/scripts/612116)
+
 一个用于 X（Twitter）的油猴脚本：在推文视频播放器的控件栏里加一个「下载」按钮，一键把视频以最高画质 MP4 保存到本地。
 
 > 适用于新版 X 前端（x.com）。Chrome 159 + Tampermonkey 5.5.1 实测通过。
@@ -14,14 +20,16 @@
 - **自动匹配视频**：通过视频海报里的 mediaId 与接口数据一一对应，引用推文、同一条推文多个视频都能正确匹配。
 - **文件命名**：`@用户名_推文ID_分辨率.mp4`（同推文多个视频追加序号）。
 - **兜底模式**：遇到非新版控件栏结构的页面时，自动退回视频右上角的胶囊按钮。
-- **自动更新**：脚本头包含 `@updateURL`，Tampermonkey 会从本仓库 `main` 分支检查更新。
+- **自动更新**：脚本头 `@updateURL` / `@downloadURL` 指向 GreasyFork 更新地址，Tampermonkey 会自动从 GreasyFork 检查并更新到最新版。
 
 ## 安装
 
 1. 安装 [Tampermonkey](https://www.tampermonkey.net/) 扩展。
 2. **Chrome 138+ 需要额外开启开关**：打开 `chrome://extensions` → 找到「篡改猴 / Tampermonkey」→ 详情 → 打开 **「允许运行用户脚本」**。否则脚本不会注入，后台 `chrome.userScripts` 为 `undefined`。
 3. 任选一种方式安装脚本：
-   - 打开本仓库的 raw 地址，Tampermonkey 会自动弹出安装页：
+   - **GreasyFork**：打开脚本主页 <https://greasyfork.org/zh-CN/scripts/612116> 点击安装；或直接打开 GreasyFork 更新地址（始终指向最新版）：
+     <https://update.greasyfork.org/scripts/612116/X%20%20Twitter%20%E8%A7%86%E9%A2%91%E4%B8%8B%E8%BD%BD%E5%99%A8.user.js>
+   - **GitHub**：打开本仓库的 raw 地址，Tampermonkey 会自动弹出安装页：
      <https://raw.githubusercontent.com/KaMmySuma/x-video-downloader/main/x-video-downloader.user.js>
    - 或在 Tampermonkey 管理面板 → 实用工具 → 从 URL 安装，粘贴上面的链接。
    - 或把 `x-video-downloader.user.js` 拖进 Chrome 窗口。
@@ -57,6 +65,10 @@
 - 仅匹配 `https://x.com/*` 与 `https://twitter.com/*`，不在 iframe 中运行。
 
 ## 更新日志
+
+### v0.1.1
+- 脚本头 `@updateURL` / `@downloadURL` 改为 GreasyFork 更新地址，Tampermonkey 自动更新走 GreasyFork。
+- README 顶部新增 GreasyFork 徽章（版本、总安装量、每日安装量、评分、License，shields.io 实时同步），安装章节新增 GreasyFork 入口。
 
 ### v0.1.0（初版）
 - 普通视频：在播放器控件栏（进度条下方按钮行）注入「下载」按钮与清晰度菜单，一键保存最高画质 MP4，支持选择清晰度与复制直链。
